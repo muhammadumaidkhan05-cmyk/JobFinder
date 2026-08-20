@@ -1,0 +1,186 @@
+// Dummy job listings used across the app. In a real product this would
+// come from an API, but this assignment runs entirely on local data.
+const jobs = [
+  {
+    id: 1,
+    title: "Frontend Developer",
+    company: "Nimbus Softwares",
+    location: "Karachi, Pakistan",
+    jobType: "Full-time",
+    salary: "PKR 120,000 - 160,000 / month",
+    skills: ["React", "Tailwind CSS", "JavaScript"],
+    description:
+      "Nimbus Softwares is looking for a Frontend Developer to build and maintain user-facing features for our SaaS dashboard. You'll work closely with designers and backend engineers to ship polished, responsive interfaces.",
+    requirements: [
+      "1+ years of experience with React.js",
+      "Strong understanding of HTML, CSS, and modern JavaScript (ES6+)",
+      "Experience with Tailwind CSS or a similar utility-first framework",
+      "Familiarity with Git and collaborative workflows",
+    ],
+    posted: "2 days ago",
+  },
+  {
+    id: 2,
+    title: "UI/UX Designer",
+    company: "Pixel Forge Studio",
+    location: "Lahore, Pakistan",
+    jobType: "Full-time",
+    salary: "PKR 100,000 - 140,000 / month",
+    skills: ["Figma", "Wireframing", "Design Systems"],
+    description:
+      "We're hiring a UI/UX Designer to craft intuitive, accessible experiences for our clients across fintech and healthtech products. You'll own the design process from research to high-fidelity prototypes.",
+    requirements: [
+      "Portfolio demonstrating end-to-end product design",
+      "Proficiency in Figma and prototyping tools",
+      "Understanding of accessibility and responsive design principles",
+      "Comfortable presenting design decisions to stakeholders",
+    ],
+    posted: "5 days ago",
+  },
+  {
+    id: 3,
+    title: "React Native Developer",
+    company: "Orbital Apps",
+    location: "Remote",
+    jobType: "Contract",
+    salary: "PKR 150,000 - 200,000 / month",
+    skills: ["React Native", "Redux", "TypeScript"],
+    description:
+      "Join Orbital Apps to build cross-platform mobile experiences for a growing logistics client. This is a 6-month contract with a strong possibility of extension.",
+    requirements: [
+      "2+ years building React Native applications",
+      "Experience with state management (Redux or Context API)",
+      "Working knowledge of TypeScript",
+      "Ability to work independently in a remote-first team",
+    ],
+    posted: "1 week ago",
+  },
+  {
+    id: 4,
+    title: "Backend Engineer (Node.js)",
+    company: "Vaultbridge Technologies",
+    location: "Islamabad, Pakistan",
+    jobType: "Full-time",
+    salary: "PKR 180,000 - 240,000 / month",
+    skills: ["Node.js", "Express", "PostgreSQL"],
+    description:
+      "Vaultbridge is looking for a Backend Engineer to design and maintain scalable APIs powering our payments platform. You'll help shape our service architecture as we grow.",
+    requirements: [
+      "3+ years of backend development experience",
+      "Strong knowledge of Node.js and REST API design",
+      "Experience with relational databases such as PostgreSQL",
+      "Understanding of authentication and API security best practices",
+    ],
+    posted: "3 days ago",
+  },
+  {
+    id: 5,
+    title: "Product Manager",
+    company: "Northstar Labs",
+    location: "Karachi, Pakistan",
+    jobType: "Full-time",
+    salary: "PKR 220,000 - 280,000 / month",
+    skills: ["Roadmapping", "Agile", "Stakeholder Management"],
+    description:
+      "We're looking for a Product Manager to lead our core platform team. You'll define product strategy, prioritize the roadmap, and work cross-functionally with design and engineering.",
+    requirements: [
+      "3+ years of product management experience in tech",
+      "Track record of shipping successful products",
+      "Excellent communication and stakeholder management skills",
+      "Comfortable working with data to inform decisions",
+    ],
+    posted: "6 days ago",
+  },
+  {
+    id: 6,
+    title: "Data Analyst Intern",
+    company: "Insight Metrics",
+    location: "Lahore, Pakistan",
+    jobType: "Internship",
+    salary: "PKR 30,000 - 40,000 / month",
+    skills: ["SQL", "Excel", "Power BI"],
+    description:
+      "A great opportunity for students to gain hands-on experience analyzing real business data. You'll support the analytics team with reporting, dashboards, and ad-hoc analysis.",
+    requirements: [
+      "Currently enrolled in a CS, Stats, or related program",
+      "Basic knowledge of SQL and spreadsheet tools",
+      "Familiarity with Power BI or similar BI tools is a plus",
+      "Strong attention to detail",
+    ],
+    posted: "4 days ago",
+  },
+  {
+    id: 7,
+    title: "DevOps Engineer",
+    company: "Cloudspire Systems",
+    location: "Remote",
+    jobType: "Full-time",
+    salary: "PKR 200,000 - 260,000 / month",
+    skills: ["AWS", "Docker", "CI/CD"],
+    description:
+      "Cloudspire is hiring a DevOps Engineer to own our cloud infrastructure and deployment pipelines. You'll help improve reliability, scalability, and developer velocity.",
+    requirements: [
+      "Experience with AWS or Azure cloud services",
+      "Hands-on experience with Docker and container orchestration",
+      "Familiarity with CI/CD tools (GitHub Actions, Jenkins, etc.)",
+      "Solid scripting skills (Bash or Python)",
+    ],
+    posted: "1 day ago",
+  },
+  {
+    id: 8,
+    title: "Junior Frontend Developer",
+    company: "Brightloop Digital",
+    location: "Karachi, Pakistan",
+    jobType: "Part-time",
+    salary: "PKR 60,000 - 80,000 / month",
+    skills: ["HTML", "CSS", "JavaScript"],
+    description:
+      "Brightloop is looking for a Junior Frontend Developer to join our marketing sites team part-time. Great fit for students looking to gain real-world experience.",
+    requirements: [
+      "Solid understanding of HTML, CSS, and JavaScript fundamentals",
+      "Some exposure to React is a plus but not required",
+      "Eagerness to learn and take feedback well",
+      "Able to commit 20 hours per week",
+    ],
+    posted: "3 days ago",
+  },
+  {
+    id: 9,
+    title: "QA Automation Engineer",
+    company: "Verifyx Labs",
+    location: "Lahore, Pakistan",
+    jobType: "Full-time",
+    salary: "PKR 140,000 - 180,000 / month",
+    skills: ["Selenium", "Cypress", "JavaScript"],
+    description:
+      "We're seeking a QA Automation Engineer to build and maintain our automated test suites, working closely with developers to catch issues before they reach production.",
+    requirements: [
+      "2+ years of experience in test automation",
+      "Experience with Cypress, Selenium, or similar frameworks",
+      "Understanding of the software testing lifecycle",
+      "Good written communication for bug reporting",
+    ],
+    posted: "5 days ago",
+  },
+  {
+    id: 10,
+    title: "Graphic Design Intern",
+    company: "Pixel Forge Studio",
+    location: "Remote",
+    jobType: "Internship",
+    salary: "PKR 25,000 - 35,000 / month",
+    skills: ["Photoshop", "Illustrator", "Branding"],
+    description:
+      "Support our design team with social media graphics, branding assets, and marketing collateral. A great starting point for students building a design portfolio.",
+    requirements: [
+      "Basic proficiency in Adobe Photoshop and Illustrator",
+      "An eye for layout, color, and typography",
+      "Portfolio or coursework samples preferred",
+      "Available at least 15 hours per week",
+    ],
+    posted: "1 week ago",
+  },
+];
+
+export default jobs;

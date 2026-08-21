@@ -65,6 +65,4 @@ npm run preview
 - Saved jobs are stored under the `jobnest_saved_jobs` key in LocalStorage.
 - The "Apply Now" button is a placeholder (shows an alert) since this is a frontend-only assignment with no backend.
 
-## Screenshots
 
-_Add screenshots of the Home, Jobs, Job Details, and Saved Jobs pages here before submission._
